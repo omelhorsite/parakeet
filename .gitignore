@@ -1,0 +1,4 @@
+/parakeet-server
+*.log
+native/tmp/
+native/parakeet
